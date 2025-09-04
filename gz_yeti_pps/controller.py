@@ -5,6 +5,7 @@ from box import Box
 from gz_yeti_pps.api import API, DEFAULT_STUB, DEFAULT_STATE_URL
 from gz_yeti_pps.log_engine import ROOT_LOGGER, Loggable
 from gz_yeti_pps.helpers import attempt_connection, parse_truthy_value
+from gz_yeti_pps.helpers.table import print_status_table
 from gz_yeti_pps.energy.storage import EnergyStorage
 
 
@@ -22,6 +23,9 @@ class YetiController(Loggable):
         self.__energy_storage = None
 
         self.stub = api_stub
+
+    def print_status_table(self):
+        print_status_table(self.state)
 
     @property
     def ac_port_state(self) -> bool:

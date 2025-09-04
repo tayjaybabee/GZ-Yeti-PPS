@@ -1,6 +1,6 @@
 [project]
 name = "gz-yeti-pps"
-version = "1.0.0-dev.1"
+version = "1.0.0-dev.2"
 description = ""
 authors = [
     {name = "Taylor B.",email = "tayjaybabee@gmail.com"}
@@ -15,7 +15,8 @@ dependencies = [
     "cachetools (>=5.5.2,<6.0.0)",
     "rich (<14.0.0)",
     "streamlit (==1.47.1)",
-    "streamlit-autorefresh (>=1.0.1,<2.0.0)"
+    "streamlit-autorefresh (>=1.0.1,<2.0.0)",
+    "pysimplegui-4-foss (>=4.60.4.1,<5.0.0.0)"
 ]
 
 
